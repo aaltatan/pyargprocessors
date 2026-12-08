@@ -1,12 +1,12 @@
 [project]
 name = "pyargprocessors"
-version = "0.2.0"
+version = "0.2.1"
 description = "A lightweight, typed Python library for turning raw function arguments into the objects a function wants, with a Process marker next to the parameter."
 readme = "README.md"
 authors = [
     { name = "aaltatan", email = "a.altatan@gmail.com" }
 ]
-license = "GPL-3.0-only"
+license = "MIT"
 requires-python = ">=3.12"
 dependencies = []
 keywords = [

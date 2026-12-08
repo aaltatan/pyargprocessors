@@ -559,4 +559,4 @@ The test suite also runs every docstring example (`--doctest-modules`).
 
 ## License
 
-GPL-3.0
+MIT. See [LICENSE](LICENSE).

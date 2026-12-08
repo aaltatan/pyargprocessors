@@ -4,7 +4,7 @@ site_url: https://aaltatan.github.io/pyargprocessors/
 repo_url: https://github.com/aaltatan/pyargprocessors
 repo_name: aaltatan/pyargprocessors
 edit_uri: edit/main/docs/
-copyright: GPL-3.0-only
+copyright: MIT
 
 theme:
   name: material
